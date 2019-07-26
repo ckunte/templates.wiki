@@ -1,0 +1,254 @@
+## Snippets in the preamble
+	
+### All captions in italics (preamble)
+
+```latex
+\usepackage[font=it]{caption}
+```
+
+### Custom font (I like EB Garamond; preamble)
+
+```latex
+\usepackage{ebgaramond}
+```
+
+### Custom font for math (preamble)
+
+```latex
+\usepackage[cmintegrals,cmbraces]{newtxmath}
+\usepackage{ebgaramond-maths}
+```
+
+### Degree symbol (preamble)
+
+```latex
+\def\deg{\ifmmode^\circ\else$^\circ$\fi} % degree symbol
+```
+
+### Document class for article (preamble)
+
+```latex
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+\usepackage[a4paper,12pt]{article} % article
+```
+
+### Document class for letter (preamble)
+
+```latex
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+\usepackage[a4paper,12pt]{letter} % letter  
+```
+
+### Geometry (preamble)
+
+```latex
+\usepackage[margin=1.25in]{geometry} % simplest option
+\usepackage[total={5.3in,8.7in}]{geometry} % custom margins
+```
+
+### Para spacing (preamble)
+
+```latex
+\setlength\parskip{3pt}
+```
+
+### Sentence case titles (preamble)
+
+```latex
+\renewcommand*\listtablename{List of tables}
+\renewcommand*\listfigurename{List of figures}
+```
+
+### Small caps sections (preamble)
+
+```latex
+\usepackage{sectsty}
+\sectionfont{\rmfamily\mdseries\normalsize\Large\scshape\MakeLowercase}
+\subsectionfont{\rmfamily\mdseries\normalsize} 
+\subsubsectionfont{\rmfamily\mdseries\itshape\normalsize}
+```
+
+## Snippets in the main content
+
+### Title
+
+Prepopulate `title{}`, `\author{}` in the preamble (date is auto-generated; which can be overriden by explicitly calling `\date{}` and prepopulating it with a date like `\date{January 1, 1990}`. `\maketitle` in the body pulls pre-populated title author (and date, if provided) information and prints it as a heading.
+
+```latex
+\title{Title here}
+\author{Author 1 \\ Some dept \and Author 2 \\ Some other dept}
+\date{\today}
+\usepackage[pdfusetitle]{hyperref} % uses above info
+\maketitle
+```
+
+### Date
+
+```latex
+\the\year % produces just the year
+{\the\month}/{\the\year} % produces in the format 9/2016
+\date{\today} % produces today's full date
+```
+
+### Figure
+
+```latex
+\begin{figure}[H]
+\centering
+\includegraphics[angle=0,width=1.0\textwidth]{fname}
+\caption{Description}
+\label{fig:fname} 
+\end{figure}
+```
+Requires `\usepackage{float}` in the preamble.
+
+### Generating graphs as a figure
+
+```latex
+\begin{figure}[H]
+  \centering
+  \begin{tikzpicture}
+    \begin{axis}[
+      xlabel=$x$,
+      ylabel={$f(x) = x^2 - x + 4$}]
+      \addplot +[mark=none]{x^2 - x + 4};
+      \addplot +[mark=none]{x^2 + x + 2};
+      \addlegendentry{Curve 1}
+      \addlegendentry{Curve 2}
+    \end{axis}
+  \end{tikzpicture}
+  \caption{Graphing example} 
+  \label{fig:fname}
+\end{figure}
+```
+Requires `\usepackage{float,pgfplots}` in the preamble.
+
+### Table
+
+```latex
+\begin{table}[H]
+\caption{Description}
+\label{tab:tname}
+\centering
+\begin{tabular}{l c}
+  Model & $\sigma$ (Std.dev.) \\
+  Full spectrum & 0.358 \\
+Narrow band & 0.343 \\
+Full spectrum / narrow band & 1.040 \\
+\end{tabular}
+\end{table}
+```
+Requires `\usepackage{float}` in the preamble.
+
+### Long table
+
+```latex
+\begin{longtable}{r p{0.65\linewidth}}
+\caption{Facility features} \\ % if added, then table gets a number 
+Platform ID & Crux \\
+Location & Offshore Northwest Australia \\
+ Water depth & 165m \\
+\label{tab:tname} % if added, then table gets a number
+\end{longtable}
+```
+Requires `\usepackage{longtable}` in the preamble.
+
+### Default row height can be set as follows in the preamble
+
+```latex
+\setlength{\extrarowheight}{2.5pt}  
+```
+
+### Index elements
+
+```latex
+\tableofcontents
+\listoftables
+\listoffigures
+```
+
+### Referencing
+
+```latex
+Figure~\ref{fig:fname} 
+\S\ref{sec:sname} % section
+\S\ref{sub:suname} % subsection
+\S\ref{ssub:ssuname} % subsubsection
+Table~\ref{tab:tname}
+\cite{bname} % referencing from bibliography
+```
+
+### Appendix (produces alphabetically ordered appendices)
+
+```latex
+\appendix
+\addcontentsline{toc}{section}{Appendices}
+\section*{Appendices}
+
+\section{Some appendix} % (fold)
+\label{sec:someappendix}
+% section someappendix (end)
+
+\section{Some other appendix} % (fold)
+\label{sec:someotherappendix}
+
+% section someotherappendix (end)
+```
+
+Sections like `Summary` that are not numbered are coded as follows in order to be linked in the TOC.
+
+### Phantom sections
+
+```latex
+\phantomsection\addcontentsline{toc}{section}{Summary}
+\section*{Summary} % (fold)
+\label{sec:summary}
+
+\input{sum.tex}
+% section summary (end)
+```
+
+### Include pdf file(s)
+
+```latex
+\includepdf[scale=1.0,angle=0,pages={-},pagecommand=\section{}]{incl/fname.pdf}
+```
+Requires `\usepackage{pdfpages}` in the preamble.
+
+### Certain pages in landscape.
+
+```latex
+\begin{landscape}
+\input{asectionhere}
+\end{landscape} 
+```
+Requires `\usepackage{pdflscape}` in the preamble.
+
+### Text color
+
+```latex
+\textcolor{red}{text to color here}
+```
+
+### Bibliography
+
+```latex
+\phantomsection\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{9}
+
+\bibitem{2fb}
+API, 
+\emph{Recommended Practice for the Design of Offshore Facilities Against Fire and Blast Loading},
+API RP 2FB,
+First edition, April 2006,
+Reaffirmed, January 2012.
+
+\bibitem{u1}
+Tore H. Soreide, Jorgen Amdahl, Ernst Eberg, Tore Holmas and Oyvind Hellan,
+\emph{USFOS: A Computer program for progressive collapse analysis of steel offshore structures. Theory manual}, 
+April 1993.
+
+\end{thebibliography}
+```
