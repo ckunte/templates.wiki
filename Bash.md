@@ -33,11 +33,6 @@ Auto cd (enables skipping the need to type `cd dirname` and instead just type `d
 ```bash
 shopt -s autocd
 ```
-b. Open anything from terminal using `cygstart`. For example, to open the current folder the shell is in, type `open .` and press enter.
-
-```bash
-    alias open="cygstart"
-```
 
 See prettier prompt later in this article.
 
