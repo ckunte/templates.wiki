@@ -33,7 +33,7 @@ ckunte@air in ~/Projects
 
 Here `ckunte` is the username, `air` is the computer name, and `~` is the home folder, and `~/Projects` folder is the current location the prompt is at. In this case, typing `ls` lists files in `~/Projects`.
 
-See prettier prompt later in this article.
+See howto set up [prettier prompt](#prettier-prompt) later in this article.
 
 ## Where are you?
 
