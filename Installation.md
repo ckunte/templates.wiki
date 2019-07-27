@@ -12,33 +12,7 @@ Unix or unix-like environment is ideal for text-processing including LaTeX, and 
 
 1. Install [Cygwin][c]. (For those without admin rights can install it in userspace via the `cmd` by first downloading the binary installation file, navigate to the downloaded location in `cmd` and type, say, `setup-x86-64.exe --no-admin` which brings up the installation window. (Note: To start with, install only what you need. You can always re-run setup to get more later, if something you need is missing.) It is best to install cygwin outside of "Program Files", say in a folder called "apps", i.e., "C:\apps\", which makes the path to access simpler.
 
-2. Find your bearings --- where you are, and how to navigate in a unix-like environment that runs on Windows. A brief pointer:
-
-	| Location in Windows (cmd)       | Location in Cygwin          |
-	| ------------------------------- | --------------------------- |
-	| C:\                             | /cygdrive/c                 |
-	| C:\Users\user.name              | /cygdrive/c/Users/user.name |
-	| C:\apps\cygwin64\home\user.name | ~/                          |
-
-	The command `ln` is your friend, which helps you create soft-links (shortcuts) via commandline. For example, if you oft-used folder (say, `favfolder` for example) is buried within folders (directories), you could create a shortcut to go to the folder in one `cd` command like this:
-
-    ```bash
-    ln -s ~/projects/folder1/subfolder2/favfolder ~/favfolder 
-    ```
-    This creates a shortcut file called `favfolder` in your `~` (Home) location. With this, now you can type `cd favfolder` and be in the `favfolder` instantly.
-
-3. Optional: Configure `bash` by modifying the file `~/.bashrc`, such as for example, simplifying working with a shell by enabling some ease of use options:
-
-    a. Auto cd (enables skipping the need to type `cd dirname` and instead just type `dirname` to go to that directory)
-
-    ```bash
-    shopt -s autocd
-    ```
-    b. Open anything from terminal using `cygstart`. For example, to open the current folder the shell is in, type `open .` and press enter.
-
-    ```bash
-    alias open="cygstart"
-    ```
+2. See [[Bash]] to set up working environment.
 
 ## Download and install texlive
 
