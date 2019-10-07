@@ -70,6 +70,20 @@
 \subsubsectionfont{\rmfamily\mdseries\itshape\normalsize}
 ```
 
+### Style list descriptions (preamble)
+
+```latex
+\usepackage{enumitem}
+\setlist[description]{font=\normalfont\emph}
+```
+
+For a multiline description (nearly like a table)
+
+```latex
+\usepackage{enumitem}
+\setlist[description]{style=multiline,leftmargin=3cm,font=\normalfont\emph}
+```
+
 ## Snippets in the main content
 
 ### Title
