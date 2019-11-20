@@ -185,14 +185,24 @@ Requires `\usepackage{longtable}` in the preamble.
 
 ### Referencing
 
+Add the following in preamble for section symbol to appear preceding the referenced number:
+
 ```latex
-Figure~\ref{fig:fname} 
-\S\ref{sec:sname} % section
-\S\ref{sub:suname} % subsection
-\S\ref{ssub:ssuname} % subsubsection
-Table~\ref{tab:tname}
+\def\sectionautorefname{\S}
+\def\subsectionautorefname{\S}
+\def\subsubsectionautorefname{\S}
+```
+
+```latex
+\autoref{fig:fname} 
+\autoref{sec:sname} % section
+\autoref{sub:suname} % subsection
+\autoref{ssub:ssuname} % subsubsection
+\autoref{tab:tname} % table
 \cite{bname} % referencing from bibliography
 ```
+
+`\autoref{tab:tname}` enables linking `Table 1`, which is an easier target to click and navigate to. Other option is to manually specify link type like so `Figure~\ref{fig:fname}`.
 
 ### Appendix (produces alphabetically ordered appendices)
 
