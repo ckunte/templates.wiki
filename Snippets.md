@@ -193,6 +193,8 @@ Add the following in preamble for section symbol to appear preceding the referen
 \def\subsubsectionautorefname{\S}
 ```
 
+Then in the content, use these:
+
 ```latex
 \autoref{fig:fname} 
 \autoref{sec:sname} % section
