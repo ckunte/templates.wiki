@@ -1,4 +1,31 @@
 ## Snippets in the preamble
+
+### Preamble snippet for Sublime Text 3
+
+Create a Snippet from _Tools > Snippets..._, paste the following block and save as `preamble.sublime-snippet`:
+
+```xml
+<snippet>
+  <content><![CDATA[
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+\documentclass[11pt,a4paper]{article}
+\usepackage{ckunte}
+\title{}
+\author{C Kunte}
+
+\begin{document}
+
+  \maketitle
+
+\end{document}
+]]></content>
+  <tabTrigger>preamble</tabTrigger>
+  <scope>text.tex.latex</scope>
+</snippet>
+```
+
+Then type `preamble` and hit tab for the above to appear in-place. The custom style `ckunte.sty` (saved as `~/texmf/ckunte.sty` and covered by the call `\usepackage{ckunte}`) covers most of the below individual preamble elements, and are provided for clarity
 	
 ### All captions in italics (preamble)
 
