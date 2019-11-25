@@ -33,17 +33,10 @@ Then type `preamble` and hit tab for the above to appear in-place. The custom st
 \usepackage[font=it]{caption}
 ```
 
-### Custom font (I like EB Garamond; preamble)
+### Custom font (preamble)
 
 ```latex
-\usepackage{ebgaramond}
-```
-
-### Custom font for math (preamble)
-
-```latex
-\usepackage[cmintegrals,cmbraces]{newtxmath}
-\usepackage{ebgaramond-maths}
+\usepackage{fourier} % Utopia fourier fonts with math support
 ```
 
 ### Degree symbol (preamble)
