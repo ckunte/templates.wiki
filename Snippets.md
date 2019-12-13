@@ -6,12 +6,12 @@ Create a Snippet from _Tools > Snippets..._, paste the following block and save 
 
 ```xml
 <snippet>
-  <content><![CDATA[
+	<content><![CDATA[
 %!TEX TS-program = xelatex
 %!TEX encoding = UTF-8 Unicode
 \documentclass[11pt,a4paper]{article}
 \usepackage{ckunte}
-\title{}
+\title{${1:Title}}
 \author{C Kunte}
 
 \begin{document}
@@ -20,8 +20,8 @@ Create a Snippet from _Tools > Snippets..._, paste the following block and save 
 
 \end{document}
 ]]></content>
-  <tabTrigger>preamble</tabTrigger>
-  <scope>text.tex.latex</scope>
+	<tabTrigger>preamble</tabTrigger>
+	<scope>text.tex.latex</scope>
 </snippet>
 ```
 
@@ -138,6 +138,23 @@ Prepopulate `title{}`, `\author{}` in the preamble (date is auto-generated; whic
 ```
 Requires `\usepackage{float}` in the preamble.
 
+Or use a snippet `fig.sublime-snippet` under _Data > Packages > User_ in Sublime Text:
+
+```xml
+<snippet>
+    <content><![CDATA[
+\begin{figure}[H]
+  \centering
+  \includegraphics[angle=0,width=1.0\textwidth]{${1:filename}}
+  \caption{${2:Description}}
+  \label{fig:${1:filename}} 
+\end{figure}
+]]></content>
+    <tabTrigger>fig</tabTrigger>
+    <scope>text.tex.latex</scope>
+</snippet>
+```
+
 ### Generating graphs as a figure
 
 ```latex
@@ -175,6 +192,28 @@ Full spectrum / narrow band & 1.040 \\
 \end{table}
 ```
 Requires `\usepackage{float}` in the preamble.
+
+Or use a snippet `tabl.sublime-snippet` under _Data > Packages > User_:
+
+```xml
+<snippet>
+    <content><![CDATA[
+\begin{table}[H]
+\caption{${1:Description}}
+\label{tab:${2:tname}}
+\centering
+  \begin{tabular}{+l^c}
+         Label1 & Label2 \\
+  \rowstyle{\itshape}
+  Full spectrum & 0.358 \\
+    Narrow band & 0.343 \\
+  \end{tabular}
+\end{table}
+]]></content>
+    <tabTrigger>tabl</tabTrigger>
+    <scope>text.tex.latex</scope>
+</snippet>
+```
 
 ### Long table
 
@@ -286,17 +325,17 @@ Requires `\usepackage{pdflscape}` in the preamble.
 
 \bibitem{2fb}
 API, 
-\emph{Recommended Practice for the Design of Offshore Facilities Against Fire and Blast Loading},
+\emph{Recommended Practice for the Design of Offshore Facilities Against 
+Fire and Blast Loading},
 API RP 2FB,
 First edition, April 2006,
 Reaffirmed, January 2012.
 
 \bibitem{u1}
 Tore H. Soreide, Jorgen Amdahl, Ernst Eberg, Tore Holmas and Oyvind Hellan,
-\emph{USFOS: A Computer program for progressive collapse analysis of steel offshore structures. Theory manual}, 
+\emph{USFOS: A Computer program for progressive collapse analysis of steel 
+offshore structures. Theory manual}, 
 April 1993.
 
 \end{thebibliography}
 ```
-
-[s]: https://github.com/ckunte/templates/blob/master/texmf/ckunte.sty
