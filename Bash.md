@@ -1,11 +1,11 @@
 # Bash
 
-If you are going to spend considerable time using Terminal, then it needs setting-up in a way that it does not fight you. Colors, shortcuts, smart tools, easy navigation, and ease of accessing files and folders between Terminal and your GUI are all essential in making Terminal your home.
+If you are going to spend considerable time using Terminal, then it needs setting-up in a way that it does not fight you. Colors, shortcuts, smart tools, easy navigation, and ease of accessing files and folders between Terminal and your GUI help in making Terminal your home.
 
 As an end user of unix and unix-like systems, this is an earnest attempt to assist one who is new to such systems with two key objectives:
 
 1. Enable a newbie to start with unix and unix-like systems with relative ease
-2. Make command line interface (CLI) comfortable to use --- reinforcing item 1
+2. Make command line interface (CLI) comfortable to use &mdash; reinforcing item 1
 
 ### Conventions in this guide
 

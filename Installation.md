@@ -16,10 +16,10 @@ Unix or unix-like environment is ideal for text-processing including LaTeX, and 
 
 ## Download and install texlive
 
-1. Open bash and run the following commands (one line at a time):
+1. Open bash and run the following commands (one line at a time) --- find the [mirror](https://ctan.org/mirrors) closest to you:
 
     ```bash
-    curl -LO http://mirror.ctan.org/systems/texlive/tlnet/install-tl-unx.tar.gz
+    curl -LO http://mirror.aarnet.edu.au/pub/CTAN/systems/texlive/tlnet/install-tl-unx.tar.gz
     ```
     If `curl` is not available, then use `wget`:
 
