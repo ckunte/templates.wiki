@@ -36,8 +36,14 @@ Then type `preamble` and hit tab for the above to appear in-place. The custom st
 ### Custom font (preamble)
 
 ```latex
-\usepackage{fourier} % Utopia fourier fonts with math support
+\usepackage[proportional,osf,scaled=1.064]{erewhon}
+\usepackage[erewhon,vvarbb,bigdelims]{newtxmath}
+%\usepackage[bitstream-charter]{mathdesign}
+%\usepackage{ebgaramond}
+%\usepackage{fourier} % Utopia fourier fonts with math support (erewhon is similar)
 ```
+
+Many fonts with Math support are available at [LaTeX Font Catalogue](https://tug.org/FontCatalogue/mathfonts.html).
 
 ### Degree symbol (preamble)
 
