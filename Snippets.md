@@ -2,7 +2,7 @@
 
 ### Preamble snippet for Sublime Text 3
 
-Create a Snippet from _Tools > Snippets..._, paste the following block and save as `preamble.sublime-snippet`:
+Create a Snippet from _Tools > Snippets..._, paste the following block and save as `note.sublime-snippet`:
 
 ```xml
 <snippet>
@@ -20,12 +20,12 @@ Create a Snippet from _Tools > Snippets..._, paste the following block and save 
 
 \end{document}
 ]]></content>
-	<tabTrigger>preamble</tabTrigger>
+	<tabTrigger>note</tabTrigger>
 	<scope>text.tex.latex</scope>
 </snippet>
 ```
 
-Then type `preamble` and hit tab for the above to appear in-place. The custom style [`ckunte.sty`][s] (saved as `~/texmf/ckunte.sty` and covered by the call `\usepackage{ckunte}`) covers most of the below individual preamble elements, and are provided for clarity.
+Then type `note` and hit tab for the above to appear in-place. The custom style [`ckunte.sty`][s] (saved as `~/texmf/ckunte.sty` and covered by the call `\usepackage{ckunte}`) covers most of the below individual preamble elements, and are provided for clarity.
 
 ### All captions in italics (preamble)
 
