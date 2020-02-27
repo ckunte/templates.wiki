@@ -190,10 +190,10 @@ Requires `\usepackage{float,pgfplots}` in the preamble.
 \label{tab:tname}
 \centering
 \begin{tabular}{l c}
-  Model & $\sigma$ (Std.dev.) \\
-  Full spectrum & 0.358 \\
-Narrow band & 0.343 \\
-Full spectrum / narrow band & 1.040 \\
+  Model & $\sigma$ (Std.dev.) \\\\
+  Full spectrum & 0.358 \\\\
+Narrow band & 0.343 \\\\
+Full spectrum / narrow band & 1.040 \\\\
 \end{tabular}
 \end{table}
 ```
