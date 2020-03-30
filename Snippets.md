@@ -25,7 +25,9 @@ Create a Snippet from _Tools > Snippets..._, paste the following block and save 
 </snippet>
 ```
 
-Then type `note` and hit tab for the above to appear in-place. The custom style [`ckunte.sty`][s] (saved as `~/texmf/ckunte.sty` and covered by the call `\usepackage{ckunte}`) covers most of the below individual preamble elements, and are provided for clarity.
+Then type `note` and hit tab for the above to appear in-place. The custom style [`ckunte.sty`][ck] (saved as `~/texmf/ckunte.sty` and covered by the call `\usepackage{ckunte}`) covers most of the below individual preamble elements, and are provided for clarity.
+
+[ck]: https://github.com/ckunte/templates/blob/master/texmf/ckunte.sty "templates/ckunte.sty at master · ckunte/templates · GitHub"
 
 ### All captions in italics (preamble)
 
