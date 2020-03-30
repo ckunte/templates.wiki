@@ -250,7 +250,7 @@ Requires `\usepackage{longtable}` in the preamble.
 
 ### Referencing
 
-Add the following in preamble for section symbol to appear preceding the referenced number:
+Add the following in preamble for section symbol to appear preceding the referenced number. Ensure these lines are after `\hyperref` call in the preamble.
 
 ```latex
 \def\sectionautorefname{\S}
