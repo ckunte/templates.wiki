@@ -126,9 +126,9 @@ Unix or unix-like environment is ideal for text-processing including LaTeX, and 
     Once installed, TeX Live needs to be added to the path, and the best way to do it is to add it to `.bashrc` as below:
 
     ```bash
-    PATH=/usr/local/texlive/2018/bin/x86_64-linux:$PATH; export PATH
-    MANPATH=/usr/local/texlive/2018/texmf-dist/doc/man:$MANPATH; export MANPATH
-    INFOPATH=/usr/local/texlive/2018/texmf-dist/doc/info:$INFOPATH; export INFOPATH
+    PATH=/usr/local/texlive/2019/bin/x86_64-linux:$PATH; export PATH
+    MANPATH=/usr/local/texlive/2019/texmf-dist/doc/man:$MANPATH; export MANPATH
+    INFOPATH=/usr/local/texlive/2019/texmf-dist/doc/info:$INFOPATH; export INFOPATH
     ```
     Reload `.bashrc`:
 
@@ -138,7 +138,7 @@ Unix or unix-like environment is ideal for text-processing including LaTeX, and 
     Now to add some packages I need:
 
     ```bash
-    env PATH="$PATH" tlmgr install datetime ebgaramond ebgaramond-maths enumitem pdfpages pgfplots placeins pythonhighlight sectsty titling
+    sudo tlmgr install datetime enumitem erewhon fmtcount ly1 newtx pdfpages pgfplots placeins pythonhighlight sectsty titling
     ```
 ## Typeset 
 
@@ -147,4 +147,18 @@ Once installed, the command to compile a LaTeX file is easy:
 ```bash
 xelatex somefile.tex
 ```
+
+To enable multiple runs, add this function to `.bashrc` or `.zshrc` file:
+
+```bash
+# Usage: run <n> xelatex somefile.tex, where <n> is the number of times to run
+run() {
+    number=$1
+    shift
+    for i in `seq $number`; do
+        $@
+    done
+}
+```
+
 [c]: https://www.cygwin.com/
