@@ -19,29 +19,29 @@ Unix or unix-like environment is ideal for text-processing including LaTeX, and 
 1. Open bash and run the following commands (one line at a time) --- find the [mirror](https://ctan.org/mirrors) closest to you:
 
     ```bash
-    curl -LO http://mirror.aarnet.edu.au/pub/CTAN/systems/texlive/tlnet/install-tl-unx.tar.gz
+    $ curl -LO http://mirror.aarnet.edu.au/pub/CTAN/systems/texlive/tlnet/install-tl-unx.tar.gz
     ```
     If `curl` is not available, then use `wget`:
 
     ```bash
-    wget http://mirror.ctan.org/systems/texlive/tlnet/install-tl-unx.tar.gz
+    $ wget http://mirror.ctan.org/systems/texlive/tlnet/install-tl-unx.tar.gz
     ```
     Once the file is downloaded, unzip it as below:
 
     ```bash
-    tar -xvzf install-tl-unx.tar.gz
+    $ tar -xvzf install-tl-unx.tar.gz
     ```
 2. Once done, navigate to the unzipped folder that starts with `install-tl-` in bash, for example, type an initial part of the foldername and hit tab:
 
     ```bash
-    cd install-tl-20181128
+    $ cd install-tl-20181128
     ```
 3. Install texlive
 
     Run the following command:
 
     ```bash
-    ./install-tl
+    $ ./install-tl
     ```
     These options are presented:
 
@@ -133,19 +133,19 @@ Unix or unix-like environment is ideal for text-processing including LaTeX, and 
     Reload `.bashrc`:
 
     ```bash
-    . ~/.bashrc
+    $ . ~/.bashrc
     ```
     Now to add some packages I need:
 
     ```bash
-    sudo tlmgr install datetime enumitem erewhon fmtcount ly1 newtx pdfpages pgfplots placeins pythonhighlight sectsty titling
+    $ sudo tlmgr install datetime enumitem erewhon fmtcount ly1 newtx pdfpages pgfplots placeins pythonhighlight sectsty titling
     ```
 ## Typeset 
 
 Once installed, the command to compile a LaTeX file is easy:
 
 ```bash
-xelatex somefile.tex
+$ xelatex somefile.tex
 ```
 
 To enable multiple runs, add this function to `.bashrc` or `.zshrc` file:
