@@ -126,9 +126,9 @@ Unix or unix-like environment is ideal for text-processing including LaTeX, and 
     Once installed, TeX Live needs to be added to the path, and the best way to do it is to add it to `.bashrc` as below:
 
     ```bash
-    PATH=/usr/local/texlive/2019/bin/x86_64-linux:$PATH; export PATH
-    MANPATH=/usr/local/texlive/2019/texmf-dist/doc/man:$MANPATH; export MANPATH
-    INFOPATH=/usr/local/texlive/2019/texmf-dist/doc/info:$INFOPATH; export INFOPATH
+    PATH=/usr/local/texlive/2018/bin/x86_64-linux:$PATH; export PATH
+    MANPATH=/usr/local/texlive/2018/texmf-dist/doc/man:$MANPATH; export MANPATH
+    INFOPATH=/usr/local/texlive/2018/texmf-dist/doc/info:$INFOPATH; export INFOPATH
     ```
     Reload `.bashrc`:
 
