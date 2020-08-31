@@ -194,7 +194,7 @@ import matplotlib
 matplotlib.use("pgf")
 matplotlib.rcParams.update({
     "pgf.texsystem": "xelatex", # Needs this engine pre-installed
-    'font.family': 'Erewhon',   # This is an example. Use the font used for the document
+    'font.family': 'serif',
     'text.usetex': True,
     'pgf.rcfonts': False,
 })
