@@ -184,6 +184,39 @@ Or use a snippet `fig.sublime-snippet` under _Data > Packages > User_ in Sublime
 ```
 Requires `\usepackage{float,pgfplots}` in the preamble.
 
+### Graphs generated using matplotlib
+
+The python plot script requires the following to generate a .pgf plot file:
+
+```python
+import numpy as np
+import matplotlib
+matplotlib.use("pgf")
+matplotlib.rcParams.update({
+    "pgf.texsystem": "xelatex", # Needs this engine pre-installed
+    'font.family': 'Erewhon',   # This is an example. Use the font used for the document
+    'text.usetex': True,
+    'pgf.rcfonts': False,
+})
+import matplotlib.pyplot as plt
+```
+
+And these lines for scaling the plot:
+
+```python
+fig = plt.gcf()
+fig.set_size_inches(5.0, 3.75)
+plt.savefig('someplot.pgf')
+```
+
+Often the plot generated has font sizes a tad too large. Fix this by (a) performing a REGEX search to find all `\fontsize` occurrences within `someplot.pgf` file (used here as an example), (b) select all occurrences, and delete these occurrences. The following can be used for REGEX search in Sublime Text:
+
+```perl
+\\fontsize{[0-9]{1,}.[0-9]{1,}}{[0-9]{1,}.[0-9]{1,}}
+```
+
+This will remove the hard-coded font-size in `someplot.pgf` file, and force the plot to use document font size.
+
 ### Table
 
 ```latex
