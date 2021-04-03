@@ -1,12 +1,46 @@
-# Howto install LaTeX on Windows 10
+# Installation
 
-Installing LaTeX on Windows 10 is described in the following steps:
+## On MacOS
 
-1. Setup operating environment
+TUG by default offers a [MacTeX] version that is 4GB in size. It also provides a smaller [BasicTeX], which is about 93MB in size. The latter works just fine for my most use cases. Here is how it can be installed on a Mac:
+
+```bash
+$ brew install --cask basictex
+```
+
+Any additional desired package that does not exist in BasicTeX can easily be selectively installed using either the [TeX Live Manager][tlu] `tlmgr` (command line) or [TeX Live Utility][tlu] (GUI). 
+
+### Additional packages
+
+Any additional packages needed, I install them as below:
+
+```bash
+$ sudo tlmgr install datetime ebgaramond enumitem erewhon fmtcount ly1 \
+newtx pdfpages pgfplots placeins pythonhighlight sectsty titling xstring
+```
+
+Note: MacTeX package as a whole is updated annually, and so for upgrading the package, one needs to run the following:
+
+```bash
+$ brew update
+$ brew upgrade
+```
+One upgraded, additional packages will need to be re-installed again.
+
+[MacTeX]: http://www.tug.org/mactex/index.html "MacTeX - TeX Users Group"
+[BasicTeX]: http://www.tug.org/mactex/morepackages.html "More Packages - MacTeX - TeX Users Group"
+[tlm]: http://www.tug.org/texlive/tlmgr.html "tlmgr - TeX Live - TeX Users Group"
+[tlu]: http://amaxwell.github.io/tlutility/GettingStarted.html "Getting Started"
+
+## On Linux and Windows 10
+
+Installing LaTeX on Linux or Windows 10 is described in the following steps:
+
+1. Set-up operating environment first (for Windows 10 only)
 2. Download and install texlive
 3. Typeset
 
-## Setup an environment
+### Setup an environment in Windows 10
 
 Unix or unix-like environment is ideal for text-processing including LaTeX, and therefore, setting-up a unix-like environment is highly recommended. Luckily, Windows has a few choices, and the following two are most prominent and useful to novice and pro users alike: (1) Cygwin, and (2) Ubuntu on Windows 10 via WSL. This note considers Cygwin as it is the easiest setup, without the need for an admin intervention, unlike WSL setup.
 
@@ -14,7 +48,9 @@ Unix or unix-like environment is ideal for text-processing including LaTeX, and 
 
 2. See [[Bash]] to set up working environment.
 
-## Download and install texlive
+[c]: https://www.cygwin.com/
+
+### Download and install texlive
 
 1. Open bash and run the following commands (one line at a time) --- find the [mirror](https://ctan.org/mirrors) closest to you:
 
@@ -138,7 +174,8 @@ Unix or unix-like environment is ideal for text-processing including LaTeX, and 
     Now to add some packages I need:
 
     ```bash
-    $ sudo tlmgr install datetime enumitem erewhon fmtcount ly1 newtx pdfpages pgfplots placeins pythonhighlight sectsty titling
+    $ sudo tlmgr install datetime ebgaramond enumitem erewhon fmtcount ly1 \
+    newtx pdfpages pgfplots placeins pythonhighlight sectsty titling xstring
     ```
 ## Typeset 
 
@@ -160,5 +197,3 @@ run() {
     done
 }
 ```
-
-[c]: https://www.cygwin.com/
