@@ -2,7 +2,7 @@
 
 ## On MacOS
 
-TUG by default offers a [MacTeX] version that is 4GB in size. It also provides a smaller [BasicTeX], which is about 93MB in size. The latter works just fine for my most use cases. Here is how it can be installed on a Mac:
+TUG by default offers a [MacTeX] version that is 4GB in size. It also provides a smaller [BasicTeX], which is about 93MB in size. The latter works just fine for my most use cases. Here is how it can be installed on a Mac using [Homebrew]:
 
 ```bash
 $ brew install --cask basictex
@@ -29,6 +29,7 @@ One upgraded, additional packages will need to be re-installed again.
 
 [MacTeX]: http://www.tug.org/mactex/index.html "MacTeX - TeX Users Group"
 [BasicTeX]: http://www.tug.org/mactex/morepackages.html "More Packages - MacTeX - TeX Users Group"
+[Homebrew]: https://brew.sh/ "The Missing Package Manager for macOS (or Linux) - Homebrew"
 [tlm]: http://www.tug.org/texlive/tlmgr.html "tlmgr - TeX Live - TeX Users Group"
 [tlu]: http://amaxwell.github.io/tlutility/GettingStarted.html "Getting Started"
 
