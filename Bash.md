@@ -59,7 +59,7 @@ shopt -s autocd
 
 ### Links to locations (directories)
 
-The command `ln` is your friend, which helps you create soft-links (shortcuts) via CLI. For example, if you oft-used folder (say, `favfolder` for example) is buried within folders (directories), you could create a shortcut to go to the folder in one `cd` command like this:
+The command `ln` is your friend, which helps you create soft-links (shortcuts) via CLI. For example, if your oft-used folder (say, `favfolder` for example) is buried within folders (directories), you could create a shortcut to go to the folder in one `cd` command like this:
 
 ```bash
 ln -s ~/folder/folder1/subfolder2/favfolder ~/favfolder 
