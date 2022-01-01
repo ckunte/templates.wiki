@@ -8,7 +8,9 @@ TUG by default offers a [MacTeX] version that is 4GB in size. It also provides a
 $ brew install --cask basictex
 ```
 
-Any additional desired package that does not exist in BasicTeX can easily be selectively installed using either the [TeX Live Manager][tlu] `tlmgr` (command line) or [TeX Live Utility][tlu] (GUI). 
+Any additional desired package that does not exist in BasicTeX can easily be selectively installed using either the [TeX Live Manager][tlu] `tlmgr` (command line) or [TeX Live Utility][tlu] (GUI).
+
+To install from a local mirror, see the page to set-up and install from a [local texlive mirror](https://github.com/ckunte/templates/wiki/Local-texlive-mirror).
 
 ### Additional packages
 
