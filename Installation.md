@@ -17,8 +17,8 @@ To install from a local mirror, see the page to set-up and install from a [local
 Any additional packages needed, I install them as below:
 
 ```bash
-$ sudo tlmgr install datetime ebgaramond enumitem erewhon fmtcount ly1 \
-newtx pdfpages pgfplots placeins pythonhighlight sectsty titling xstring
+$ sudo tlmgr install datetime enumitem erewhon fmtcount ly1 newtx \
+pdfpages pgfplots placeins pythonhighlight sectsty titling xstring
 ```
 
 Note: MacTeX package as a whole is updated annually, and so for upgrading the package, one needs to run the following:
